@@ -13,7 +13,7 @@ This documentation is to describe how to use [NNNBA](https://nnnba.herokuapp.com
 ## Players
 ![Main Page](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/main_01.png)
 
-The main page displays all NBA players from last year, with how much they got paid (PAID ▴) and how much they'll get paid in the 2017-18 season (PROJECTED SALARIES ▴). Both columns can be sorted. There's a search bar which allows you to search for specific players, as can be seen from the image below
+The main page displays all NBA players from last year, with how much they got paid (PAID ▴) and how much they'll get paid in the 2017-18 season (PROJECTED SALARIES ▴). A player with $0 Projected Salaries means that they are currently not contracted with a specific team, thus has no salary in the books for the 2017-18 season. Both columns can be sorted. There's a search bar which allows you to search for specific players, as can be seen from the image below.
 
 ![Search for a player](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/main_02.png)
 
@@ -54,10 +54,20 @@ A player's **WORTH** is calculated based on their stats from the previous season
 
 It is still possible to search for a specific players to view their calculated worth and value difference. It is also possible to click on each player's name, which will take you back to the [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view) page.
 
+## Undervalued Players
+Since each model can calculate how much a player is worth, then it is possible to see who is undervalued/overvalued.
+
+![Undervalued Players](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_undervalued.png)
+
+Using Bayesian Ridge Regression model, calculation shows that Isaiah Thomas is actually the most undervalued player. KAT is the second most undervalued player, who is still on his rookie contract, which explains the vast difference in value and projected salary. Hilariously, the most overpaid player is Chandler Parsons, who will be getting paid $23,112,004.00 and only put up 6.2 PTS 2.5 REB 1.6 AST last season.
+
 ## Coefficients
 Some of the models surfaces the coefficients. The higher a coefficient is, the more it correlates to a higher salary. Different models has different coefficients calculated, and it is actually quite interesting to see the differences. 
 
 ### Example Usage
 ![Coefficient](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/coef.png)
 
-For example, the image above shows that Bayesian Ridge has calculated that higher MIN/G and PTS/G is highly correlated with the value of a player, based on last year's stats. This makes sense, as expensive superstars have a tendency to play more minutes. The next most important stat is REB, which is found to be a lot more important to AST. This is probably due to the smaller pool of big men in the league, and we are at the golden age of point guards. It is also (in my opinion) easier for an average player to get an assist than a rebound, as getting consistently high rebounds usually require height and/or athleticism. Wins are obviously weighted positively. An interesting stat is the importance of FTM and FGM, which propels players like DeRozan (7.4 FTM, 9.7 FGM) and Isaiah Thomas (7.8 FTM, 9.0 FGM) to be deemed very valuable. 
+For example, the image above shows that Bayesian Ridge has calculated that higher MIN/G and PTS/G is highly correlated with the value of a player, based on last year's stats. This makes sense, as expensive superstars have a tendency to play more minutes. The next most important stat is REB, which is found to be a lot more important to AST. This is probably due to the smaller pool of big men in the league, and we are at the golden age of point guards. It is also (in my opinion) easier for an average player to get an assist than a rebound, as getting consistently high rebounds usually require height and/or athleticism. Wins are obviously weighted positively. An interesting stat is the importance of FTM and FGM, which propels players like DeRozan (7.4 FTM, 9.7 FGM) and Isaiah Thomas (7.8 FTM, 9.0 FGM) to be deemed very valuable. This doesn't necessarily mean that FTM and FGM are objectively important. It just means that the league has a tendency to pay players who have higher FTM and FGM. 
+
+# Shortcomings/Future Work
+It is important to note that this only analyzes stats based on past year performance, which is very isolated. It doesn't take into account team strength (though many models take wins into account). For example, Curry and Durant would have better stats on separate teams, and although their stats are still very impressive, the models don't take into account their stats are lowered than what it could've been. Therefore, their salary value is lowered. The models also don't take into account potential. For example, KAT put up amazing stats, and he is only 21. Giannis Antetokounmpo is only 22, and sky is the limit. However, their young age and potential for growth should make them be worth more, but the model does not take that into account.
