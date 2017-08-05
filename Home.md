@@ -11,6 +11,7 @@ There are 2 main views: [Players](https://github.com/joeyism/nnnba_website/wiki#
    * [Find Undervalued Players](#undervalued-players)
    * [Coefficients](#coefficients)
    * [Coefficients: Example Usage](#example-usage)
+   * [Which Model Should I Pick?](#which-model-should-i-pick)
 * [Shortcomings/Future Work](#shortcomingsfuture-work)
 * [Contribution](#contribution)
 
@@ -74,7 +75,7 @@ Some of the models surfaces the coefficients. The higher a coefficient is, the m
 
 For example, the image above shows that Bayesian Ridge has calculated that higher MIN/G and PTS/G is highly correlated with the value of a player, based on last year's stats. This makes sense, as expensive superstars have a tendency to play more minutes. The next most important stat is REB, which is found to be a lot more important to AST. This is probably due to the smaller pool of big men in the league, and we are at the golden age of point guards. It is also (in my opinion) easier for an average player to get an assist than a rebound, as getting consistently high rebounds usually require height and/or athleticism. Wins are obviously weighted positively. An interesting stat is the importance of FTM and FGM, which propels players like DeRozan (7.4 FTM, 9.7 FGM) and Isaiah Thomas (7.8 FTM, 9.0 FGM) to be deemed very valuable. This doesn't necessarily mean that FTM and FGM are objectively important. It just means that the league has a tendency to pay players who have higher FTM and FGM. 
 
-## What Model Should I Pick?
+## Which Model Should I Pick?
 
 Honestly, whatever you think fits your view point. Because there are so many variables, there are different ways to combine each player's stats to project salary. Personally, I created AVG as it averages the 3 models that I think are the most accurate: **Bayesian Ridge Regression**, **Lasso**, and **ElasticNet**.
 
