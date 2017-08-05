@@ -1,6 +1,6 @@
 # How to Use the Site
 
-This documentation is to describe how to use [NNNBA](https://nnnba.herokuapp.com/). There are 2 main views: [Players](https://github.com/joeyism/nnnba_website/wiki#players) and [Models](https://github.com/joeyism/nnnba_website/wiki#models). Players describe player and their stats, while Models describe each player's calculated value based on the models, along with the details of what each model values.
+This documentation is to describe how to use [NNNBA](https://nnnba.herokuapp.com/). If you want to understand how the model works in details, please see the [NNNBA repo](https://github.com/joeyism/nnnba). There are 2 main views: [Players](https://github.com/joeyism/nnnba_website/wiki#players) and [Models](https://github.com/joeyism/nnnba_website/wiki#models). Players describe player and their stats, while Models describe each player's calculated value based on the models, along with the details of what each model values.
 
 * [Players](https://github.com/joeyism/nnnba_website/wiki#players)
    * [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view)
@@ -8,6 +8,8 @@ This documentation is to describe how to use [NNNBA](https://nnnba.herokuapp.com
 * [Models](https://github.com/joeyism/nnnba_website/wiki#models)
    * [Coefficients](https://github.com/joeyism/nnnba_website/wiki#coefficients)   
    * [Example Usage](https://github.com/joeyism/nnnba_website/wiki#example-usage)
+* [Shortcomings/Future Work](https://github.com/joeyism/nnnba_website/wiki#shortcomingsfuture-work)
+* [Contribution](https://github.com/joeyism/nnnba_website/wiki#contribution)
 
 
 ## Players
@@ -71,3 +73,6 @@ For example, the image above shows that Bayesian Ridge has calculated that highe
 
 # Shortcomings/Future Work
 It is important to note that this only analyzes stats based on past year performance, which is very isolated. It doesn't take into account team strength (though many models take wins into account). For example, Curry and Durant would have better stats on separate teams, and although their stats are still very impressive, the models don't take into account their stats are lowered than what it could've been. Therefore, their salary value is lowered. The models also don't take into account potential. For example, KAT put up amazing stats, and he is only 21. Giannis Antetokounmpo is only 22, and sky is the limit. However, their young age and potential for growth should make them be worth more, but the model does not take that into account.
+
+# Contribution
+If you want to contribute to the site, please see [CONTRIBUTING](https://github.com/joeyism/nnnba_website/blob/master/CONTRIBUTING.md) guidelines. If you want to contribute to the NNNBA model, please see the [NNNBA repo](https://github.com/joeyism/nnnba).
