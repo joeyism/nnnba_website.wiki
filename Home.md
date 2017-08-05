@@ -8,8 +8,9 @@ There are 2 main views: [Players](https://github.com/joeyism/nnnba_website/wiki#
    * [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view)
    * [Player View: Model Selected](https://github.com/joeyism/nnnba_website/wiki#player-view-model-selected)
 * [Models](https://github.com/joeyism/nnnba_website/wiki#models)
+   * [Find Undervalued Players](https://github.com/joeyism/nnnba_website/wiki#undervalued-players)
    * [Coefficients](https://github.com/joeyism/nnnba_website/wiki#coefficients)   
-   * [Example Usage](https://github.com/joeyism/nnnba_website/wiki#example-usage)
+   * [Coefficients: Example Usage](https://github.com/joeyism/nnnba_website/wiki#example-usage)
 * [Shortcomings/Future Work](https://github.com/joeyism/nnnba_website/wiki#shortcomingsfuture-work)
 * [Contribution](https://github.com/joeyism/nnnba_website/wiki#contribution)
 
