@@ -29,7 +29,9 @@ There's a dropdown menu that allows you to select a specific model.
 By selecting a specific model, an additional field of **WORTH** is shown. This field is the calculated value, based on the selected model. For example, from the image above, the model [Bayes Ridge](http://scikit-learn.org/stable/auto_examples/linear_model/plot_bayesian_ridge.html) has calculated, based solely on Seth Curry's stats last year, that he is actually worth $7,929,546.49 instead of the $3,028,410.00 that he is getting paid. To see details the model details, click on [View Model Details]((https://github.com/joeyism/nnnba_website/wiki#models)
 
 # Models
+
 ![Model](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_avg.png)
+
 Each model takes in the stats (same ones that are displayed in the [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view) ), and computes to find the player's value. Each model is sorted by calculated **WORTH**.
 
 There are 9 models available:
@@ -45,6 +47,9 @@ There are 9 models available:
 
 A player's **WORTH** is calculated based on their stats from the previous season, and **VALUE DIFFERENCE** is the `WORTH - VALUE DIFFERENCE`. A positive Value Difference means the player is underpaid, and a negative Value Difference means the player is overpaid.
 
-![Search for a player](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_avg_search.png)
+![Search for a player]
+
+(https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_avg_search.png)
+
 It is still possible to search for a specific players to view their calculated worth and value difference. It is also possible to click on each player's name, which will take you back to the [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view) page.
 
