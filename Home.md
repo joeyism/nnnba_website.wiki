@@ -1,5 +1,8 @@
 # How to Use the Site
 
+* [Main Page](https://github.com/joeyism/nnnba_website/wiki#main-view)
+* [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view)
+
 ## Main Page
 ![Main Page](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/main_01.png)
 
