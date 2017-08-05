@@ -63,7 +63,7 @@ Since each model can calculate how much a player is worth, then it is possible t
 
 ![Undervalued Players](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_undervalued.png)
 
-Using Bayesian Ridge Regression model, calculation shows that Isaiah Thomas is actually the most undervalued player. KAT is the second most undervalued player, who is still on his rookie contract, which explains the vast difference in value and projected salary. Hilariously, the most overpaid player is Chandler Parsons, who will be getting paid $23,112,004.00 and only put up 6.2 PTS 2.5 REB 1.6 AST last season.
+Using Bayesian Ridge Regression model, calculation shows that Isaiah Thomas is actually the most undervalued player. KAT is the second most undervalued player, who is still on his rookie contract, which explains the vast difference in value and projected salary. Hilariously, the most overpaid player is Chandler Parsons, who will be getting paid $23,112,004.00 and only put up 6.2 PTS 2.5 REB 1.6 AST last season. Based on those stats, he should only be getting paid $3,064,453.95.
 
 ## Coefficients
 Some of the models surfaces the coefficients. The higher a coefficient is, the more it correlates to a higher salary. Different models has different coefficients calculated, and it is actually quite interesting to see the differences. 
