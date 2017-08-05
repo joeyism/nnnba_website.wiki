@@ -30,9 +30,9 @@ By selecting a specific model, an additional field of **WORTH** is shown. This f
 
 # Models
 ![Model](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_avg.png)
-Each model takes in the stats (same ones that are displayed in the [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view) ), and computes to find the player's value. 
+Each model takes in the stats (same ones that are displayed in the [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view) ), and computes to find the player's value. Each model is sorted by calculated **WORTH**.
 
-There are 8 models available:
+There are 9 models available:
 * [linear regression](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html)
 * [lasso](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LassoCV.html)
 * [ridge](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.RidgeCV.html)
@@ -41,4 +41,10 @@ There are 8 models available:
 * [XGBoost](http://xgboost.readthedocs.io/en/latest/python/python_api.html)
 * [ElasticNet](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.ElasticNet.html)
 * [TheilSen](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.TheilSenRegressor.html#sklearn.linear_model.TheilSenRegressor)
+* avg, which averages Bayesian Ridge, Lasso, and ElasticNet
+
+A player's **WORTH** is calculated based on their stats from the previous season, and **VALUE DIFFERENCE** is the `WORTH - VALUE DIFFERENCE`. A positive Value Difference means the player is underpaid, and a negative Value Difference means the player is overpaid.
+
+![Search for a player](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_avg_search.png)
+It is still possible to search for a specific players to view their calculated worth and value difference. It is also possible to click on each player's name, which will take you back to the [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view) page.
 
