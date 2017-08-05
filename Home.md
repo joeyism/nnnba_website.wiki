@@ -1,5 +1,7 @@
 # How to Use the Site
 
+This documentation is to describe how to use [NNNBA](https://nnnba.herokuapp.com/). There are 2 main views: [Players](https://github.com/joeyism/nnnba_website/wiki#players) and [Models](https://github.com/joeyism/nnnba_website/wiki#models). Players describe player and their stats, while Models describe each player's calculated value based on the models, along with the details of what each model values.
+
 * [Players](https://github.com/joeyism/nnnba_website/wiki#players)
    * [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view)
    * [Player View: Model Selected](https://github.com/joeyism/nnnba_website/wiki#player-view-model-selected)
@@ -27,3 +29,16 @@ There's a dropdown menu that allows you to select a specific model.
 By selecting a specific model, an additional field of **WORTH** is shown. This field is the calculated value, based on the selected model. For example, from the image above, the model [Bayes Ridge](http://scikit-learn.org/stable/auto_examples/linear_model/plot_bayesian_ridge.html) has calculated, based solely on Seth Curry's stats last year, that he is actually worth $7,929,546.49 instead of the $3,028,410.00 that he is getting paid. To see details the model details, click on [View Model Details]((https://github.com/joeyism/nnnba_website/wiki#models)
 
 # Models
+![Model](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_avg.png)
+Each model takes in the stats (same ones that are displayed in the [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view) ), and computes to find the player's value. 
+
+There are 8 models available:
+* [linear regression](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html)
+* [lasso](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LassoCV.html)
+* [ridge](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.RidgeCV.html)
+* [bayesian ridge](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.BayesianRidge.html)
+* [keras regressor](https://keras.io/scikit-learn-api/)
+* [XGBoost](http://xgboost.readthedocs.io/en/latest/python/python_api.html)
+* [ElasticNet](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.ElasticNet.html)
+* [TheilSen](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.TheilSenRegressor.html#sklearn.linear_model.TheilSenRegressor)
+
