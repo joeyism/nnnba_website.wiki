@@ -6,6 +6,9 @@ This documentation is to describe how to use [NNNBA](https://nnnba.herokuapp.com
    * [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view)
    * [Player View: Model Selected](https://github.com/joeyism/nnnba_website/wiki#player-view-model-selected)
 * [Models](https://github.com/joeyism/nnnba_website/wiki#models)
+   * [Coefficients](https://github.com/joeyism/nnnba_website/wiki#coefficients)   
+   * [Example Usage](https://github.com/joeyism/nnnba_website/wiki#example-usage)
+
 
 ## Players
 ![Main Page](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/main_01.png)
@@ -45,9 +48,16 @@ There are 9 models available:
 * [TheilSen](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.TheilSenRegressor.html#sklearn.linear_model.TheilSenRegressor)
 * avg, which averages Bayesian Ridge, Lasso, and ElasticNet
 
-A player's **WORTH** is calculated based on their stats from the previous season, and **VALUE DIFFERENCE** is the `WORTH - VALUE DIFFERENCE`. A positive Value Difference means the player is underpaid, and a negative Value Difference means the player is overpaid.
+A player's **WORTH** is calculated based on their stats from the previous season, and **VALUE DIFFERENCE** is the `WORTH - PROJECTED SALARIES`, where Projected Salaries is the 2017-18 salary. A positive Value Difference means the player is underpaid, and a negative Value Difference means the player is overpaid.
 
 ![Search for a player](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_avg_search.png)
 
 It is still possible to search for a specific players to view their calculated worth and value difference. It is also possible to click on each player's name, which will take you back to the [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view) page.
 
+## Coefficients
+Some of the models surfaces the coefficients. The higher a coefficient is, the more it correlates to a higher salary. Different models has different coefficients calculated, and it is actually quite interesting to see the differences. 
+
+### Example Usage
+![Coefficient](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/coef.png)
+
+For example, the image above shows that Bayesian Ridge has calculated that higher MIN/G and PTS/G is highly correlated with the value of a player, based on last year's stats. This makes sense, as expensive superstars have a tendency to play more minutes. The next most important stat is REB, which is found to be a lot more important to AST. This is probably due to the smaller pool of big men in the league, and we are at the golden age of point guards. It is also (in my opinion) easier for an average player to get an assist than a rebound, as getting consistently high rebounds usually require height and/or athleticism. Wins are obviously weighted positively. An interesting stat is the importance of FTM and FGM, which propels players like DeRozan (7.4 FTM, 9.7 FGM) and Isaiah Thomas (7.8 FTM, 9.0 FGM) to be deemed very valuable. 
