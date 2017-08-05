@@ -47,9 +47,7 @@ There are 9 models available:
 
 A player's **WORTH** is calculated based on their stats from the previous season, and **VALUE DIFFERENCE** is the `WORTH - VALUE DIFFERENCE`. A positive Value Difference means the player is underpaid, and a negative Value Difference means the player is overpaid.
 
-![Search for a player]
-
-(https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_avg_search.png)
+![Search for a player](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/model_avg_search.png)
 
 It is still possible to search for a specific players to view their calculated worth and value difference. It is also possible to click on each player's name, which will take you back to the [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view) page.
 
