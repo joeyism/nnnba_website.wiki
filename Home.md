@@ -1,3 +1,5 @@
+# How To Use the Site
+
 This documentation is to describe how to use [NNNBA website](https://nnnba.herokuapp.com/). If you want to understand how the model works in details, please see the [NNNBA repo](https://github.com/joeyism/nnnba). 
 
 There are 2 main views: [Players](https://github.com/joeyism/nnnba_website/wiki#players) and [Models](https://github.com/joeyism/nnnba_website/wiki#models). Players describe player and their stats, while Models describe each player's calculated value based on the models, along with the details of what each model values.
