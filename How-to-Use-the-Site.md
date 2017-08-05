@@ -1,5 +1,3 @@
-# How to Use the Site
-
 This documentation is to describe how to use [NNNBA website](https://nnnba.herokuapp.com/). If you want to understand how the model works in details, please see the [NNNBA repo](https://github.com/joeyism/nnnba). 
 
 There are 2 main views: [Players](https://github.com/joeyism/nnnba_website/wiki#players) and [Models](https://github.com/joeyism/nnnba_website/wiki#models). Players describe player and their stats, while Models describe each player's calculated value based on the models, along with the details of what each model values.
@@ -15,7 +13,7 @@ There are 2 main views: [Players](https://github.com/joeyism/nnnba_website/wiki#
 * [Contribution](https://github.com/joeyism/nnnba_website/wiki#contribution)
 
 
-## Players
+# Players
 ![Main Page](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/main_01.png)
 
 The main page displays all NBA players from last year, with how much they got paid (PAID ▴) and how much they'll get paid in the 2017-18 season (PROJECTED SALARIES ▴). A player with $0 Projected Salaries means that they are currently not contracted with a specific team, thus has no salary in the books for the 2017-18 season. Both columns can be sorted. There's a search bar which allows you to search for specific players, as can be seen from the image below.
