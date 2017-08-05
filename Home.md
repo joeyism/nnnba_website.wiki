@@ -4,15 +4,15 @@ This documentation is to describe how to use [NNNBA website](https://nnnba.herok
 
 There are 2 main views: [Players](https://github.com/joeyism/nnnba_website/wiki#players) and [Models](https://github.com/joeyism/nnnba_website/wiki#models). Players describe player and their stats, while Models describe each player's calculated value based on the models, along with the details of what each model values.
 
-* [Players](https://github.com/joeyism/nnnba_website/wiki#players)
-   * [Player View](https://github.com/joeyism/nnnba_website/wiki#player-view)
-   * [Player View: Model Selected](https://github.com/joeyism/nnnba_website/wiki#player-view-model-selected)
-* [Models](https://github.com/joeyism/nnnba_website/wiki#models)
-   * [Find Undervalued Players](https://github.com/joeyism/nnnba_website/wiki#undervalued-players)
-   * [Coefficients](https://github.com/joeyism/nnnba_website/wiki#coefficients)   
-   * [Coefficients: Example Usage](https://github.com/joeyism/nnnba_website/wiki#example-usage)
-* [Shortcomings/Future Work](https://github.com/joeyism/nnnba_website/wiki#shortcomingsfuture-work)
-* [Contribution](https://github.com/joeyism/nnnba_website/wiki#contribution)
+* [Players](#players)
+   * [Player View](#player-view)
+   * [Player View: Model Selected](#player-view-model-selected)
+* [Models](#models)
+   * [Find Undervalued Players](#undervalued-players)
+   * [Coefficients](#coefficients)
+   * [Coefficients: Example Usage](#example-usage)
+* [Shortcomings/Future Work](#shortcomingsfuture-work)
+* [Contribution](#contribution)
 
 
 # Players
@@ -73,6 +73,10 @@ Some of the models surfaces the coefficients. The higher a coefficient is, the m
 ![Coefficient](https://raw.githubusercontent.com/joeyism/nnnba_website/master/wiki/images/coef.png)
 
 For example, the image above shows that Bayesian Ridge has calculated that higher MIN/G and PTS/G is highly correlated with the value of a player, based on last year's stats. This makes sense, as expensive superstars have a tendency to play more minutes. The next most important stat is REB, which is found to be a lot more important to AST. This is probably due to the smaller pool of big men in the league, and we are at the golden age of point guards. It is also (in my opinion) easier for an average player to get an assist than a rebound, as getting consistently high rebounds usually require height and/or athleticism. Wins are obviously weighted positively. An interesting stat is the importance of FTM and FGM, which propels players like DeRozan (7.4 FTM, 9.7 FGM) and Isaiah Thomas (7.8 FTM, 9.0 FGM) to be deemed very valuable. This doesn't necessarily mean that FTM and FGM are objectively important. It just means that the league has a tendency to pay players who have higher FTM and FGM. 
+
+## What Model Should I Pick?
+
+Honestly, whatever you think fits your view point. Because there are so many variables, there are different ways to combine each player's stats to project salary. Personally, I created AVG as it averages the 3 models that I think are the most accurate: **Bayesian Ridge Regression**, **Lasso**, and **ElasticNet**.
 
 # Shortcomings/Future Work
 It is important to note that this only analyzes stats based on past year performance, which is very isolated. It doesn't take into account team strength (though many models take wins into account). For example, Curry and Durant would have better stats on separate teams, and although their stats are still very impressive, the models don't take into account their stats are lowered than what it could've been. Therefore, their salary value is lowered. The models also don't take into account potential. For example, KAT put up amazing stats, and he is only 21. Giannis Antetokounmpo is only 22, and sky is the limit. However, their young age and potential for growth should make them be worth more, but the model does not take that into account.
